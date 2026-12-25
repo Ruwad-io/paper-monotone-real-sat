@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/monotone-real-sat. This repository is kept as a read-only archive.
+
 # Monotone real circuits for unique 3-SAT: bounds in the number of variables
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
